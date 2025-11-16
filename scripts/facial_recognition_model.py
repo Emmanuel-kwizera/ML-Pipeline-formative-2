@@ -361,6 +361,8 @@ def main():
         except Exception as e:
             print(f"⚠ Error training {model_type}: {str(e)}")
             import traceback
+import utils.transport
+import utils.session
             traceback.print_exc()
             continue
     
